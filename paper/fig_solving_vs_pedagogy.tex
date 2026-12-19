@@ -1,0 +1,41 @@
+\begin{tikzpicture}
+\begin{axis}[
+    width=\columnwidth,
+    height=0.72\columnwidth,
+    xmin=0.30, xmax=0.80,
+    ymin=0.00, ymax=0.80,
+    xlabel={Solving composite},
+    ylabel={Pedagogy composite},
+    grid=both,
+    grid style={line width=.1pt, draw=gray!20},
+    major grid style={line width=.2pt,draw=gray!35},
+    tick label style={font=\small},
+    label style={font=\small},
+    legend style={draw=none, font=\scriptsize, at={(0.02,0.98)}, anchor=north west},
+]
+\addplot[
+    only marks,
+    mark=*,
+    mark size=2pt,
+    color=blue
+] coordinates {
+    (0.750,0.594)
+    (0.695,0.592)
+    (0.593,0.520)
+    (0.427,0.504)
+    (0.453,0.482)
+    (0.432,0.388)
+    (0.350,0.332)
+    (0.568,0.116)
+};
+\addplot[dashed, color=black!45] coordinates {(0.30,0.30) (0.80,0.80)};
+\node[anchor=west, font=\scriptsize] at (axis cs:0.750,0.594) {LearnLM-1.5-Pro};
+\node[anchor=west, font=\scriptsize] at (axis cs:0.695,0.592) {GPT-4o};
+\node[anchor=west, font=\scriptsize] at (axis cs:0.593,0.520) {LLaMA3.1-70B};
+\node[anchor=west, font=\scriptsize] at (axis cs:0.427,0.504) {LLaMA3.1-8B};
+\node[anchor=west, font=\scriptsize] at (axis cs:0.453,0.482) {LLaMA3.2-3B};
+\node[anchor=west, font=\scriptsize] at (axis cs:0.432,0.388) {Llemma-7B};
+\node[anchor=west, font=\scriptsize] at (axis cs:0.350,0.332) {Qwen2.5-7B-SocraticLM};
+\node[anchor=west, font=\scriptsize] at (axis cs:0.568,0.116) {Qwen2.5-Math-7B};
+\end{axis}
+\end{tikzpicture}

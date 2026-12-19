@@ -1,0 +1,28 @@
+# Operating-system and Python artifacts
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# LaTeX build products
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.pdf
+*.synctex.gz
+
+# Submission/export bundles and duplicate working packages
+*.zip
+overleaf_emnlp_tutoring_shortpaper*/
+
+# Internal drafting notes
+draft_short_paper.md
+paper_outline.md
+reference_notes.md
+
+# Third-party data should be retrieved from its original public source.
+data/TutorBench_sample.csv
+data/raw/

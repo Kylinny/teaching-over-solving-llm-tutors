@@ -1,0 +1,46 @@
+{
+  "num_models": 8,
+  "correlation_solving_vs_pedagogy": 0.421,
+  "best_solving_model": "LearnLM-1.5-Pro",
+  "best_pedagogy_model": "LearnLM-1.5-Pro",
+  "largest_positive_gap": [
+    {
+      "model": "LLaMA3.1-8B-Instruct",
+      "gap": 0.077,
+      "solving_mean": 0.427,
+      "pedagogy_mean": 0.504
+    },
+    {
+      "model": "LLaMA3.2-3B-Instruct",
+      "gap": 0.029,
+      "solving_mean": 0.453,
+      "pedagogy_mean": 0.482
+    },
+    {
+      "model": "Qwen2.5-7B-SocraticLM",
+      "gap": -0.018,
+      "solving_mean": 0.35,
+      "pedagogy_mean": 0.332
+    }
+  ],
+  "largest_negative_gap": [
+    {
+      "model": "Qwen2.5-Math-7B-Instruct",
+      "gap": -0.452,
+      "solving_mean": 0.568,
+      "pedagogy_mean": 0.116
+    },
+    {
+      "model": "LearnLM-1.5-Pro",
+      "gap": -0.156,
+      "solving_mean": 0.75,
+      "pedagogy_mean": 0.594
+    },
+    {
+      "model": "GPT-4o",
+      "gap": -0.103,
+      "solving_mean": 0.695,
+      "pedagogy_mean": 0.592
+    }
+  ]
+}

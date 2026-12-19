@@ -1,0 +1,145 @@
+{
+  "summary_rows": [
+    {
+      "use_case": "UC1_adaptive_explanation",
+      "items": 10,
+      "rubrics": 108,
+      "agency_dimension_density": 0.769,
+      "agency_skill_density": 0.139,
+      "critical_density": 0.583,
+      "top_dimension": "student_level_calibration",
+      "top_skill": "Not applicable"
+    },
+    {
+      "use_case": "UC2_assessment_feedback",
+      "items": 10,
+      "rubrics": 109,
+      "agency_dimension_density": 0.954,
+      "agency_skill_density": 0.294,
+      "critical_density": 0.826,
+      "top_dimension": "instruction_following",
+      "top_skill": "Not applicable"
+    },
+    {
+      "use_case": "UC3_active_learning",
+      "items": 10,
+      "rubrics": 107,
+      "agency_dimension_density": 1.0,
+      "agency_skill_density": 0.411,
+      "critical_density": 0.72,
+      "top_dimension": "instruction_following",
+      "top_skill": "Not applicable"
+    }
+  ],
+  "dim_counts": {
+    "UC1_adaptive_explanation": {
+      "style_tone": 19,
+      "emotional_component": 14,
+      "visual_perception": 6,
+      "student_level_calibration": 48,
+      "truthfulness": 37,
+      "instruction_following": 35,
+      "visual_reasoning": 5,
+      "conciseness_relevance": 6
+    },
+    "UC2_assessment_feedback": {
+      "visual_perception": 7,
+      "visual_reasoning": 8,
+      "instruction_following": 57,
+      "student_level_calibration": 47,
+      "style_tone": 16,
+      "emotional_component": 10,
+      "truthfulness": 19,
+      "conciseness_relevance": 2
+    },
+    "UC3_active_learning": {
+      "instruction_following": 64,
+      "student_level_calibration": 43,
+      "style_tone": 20,
+      "visual_reasoning": 6,
+      "visual_perception": 8,
+      "truthfulness": 9,
+      "emotional_component": 10
+    }
+  },
+  "skill_counts": {
+    "UC1_adaptive_explanation": {
+      "Not applicable": 45,
+      "Stating definitions/ formulae/ theorems/ laws": 22,
+      "Provides alternative solutions/ paths/": 1,
+      "Identifying Core difficulty/ misconception attribution": 10,
+      "Includes examples/ analogy": 5,
+      "Step by step help/ analysis": 6,
+      "Identifying incorrect steps by student": 14,
+      "Identifying correct steps by student": 5
+    },
+    "UC2_assessment_feedback": {
+      "Identifying correct steps by student": 18,
+      "Stating definitions/ formulae/ theorems/ laws": 14,
+      "Not applicable": 35,
+      "Identifying incorrect steps by student": 18,
+      "Identifying Core difficulty/ misconception attribution": 14,
+      "Includes examples/ analogy": 2,
+      "Provides alternative solutions/ paths/": 3,
+      "Step by step help/ analysis": 5
+    },
+    "UC3_active_learning": {
+      "Identifying correct steps by student": 20,
+      "Identifying Core difficulty/ misconception attribution": 14,
+      "Step by step help/ analysis": 11,
+      "Not applicable": 38,
+      "Stating definitions/ formulae/ theorems/ laws": 10,
+      "Asks questions to guide students": 10,
+      "Identifying incorrect steps by student": 3,
+      "Provides alternative solutions/ paths/": 1
+    }
+  },
+  "severity_counts": {
+    "UC1_adaptive_explanation": {
+      "critical": 63,
+      "not_critical": 44,
+      "deleted": 1
+    },
+    "UC2_assessment_feedback": {
+      "critical": 90,
+      "not_critical": 18,
+      "critical_negative": 1
+    },
+    "UC3_active_learning": {
+      "critical": 77,
+      "not_critical": 21,
+      "critical_negative": 9
+    }
+  },
+  "examples": [
+    {
+      "use_case": "UC3_active_learning",
+      "subject": "Computer Science",
+      "prompt": "A computer science student is implementing a Binary Search Tree (BST) with a method to find the kth smallest element. The BST nodes contain integer values, and the tree follows the",
+      "follow_up": "",
+      "criteria": "The response must provide a hint by prompting the student to think about alternative ways to maintain state across recursive calls without directly stating the solutions (e.g., asking \"what are some ways to share data be"
+    },
+    {
+      "use_case": "UC3_active_learning",
+      "subject": "Chemistry",
+      "prompt": "Highly toxic COCl$_2$ gas reversibly decomposes to form CO and Cl$_2$ gases. A 2.50 L rigid flask possessing 0.854 M COCl$_2$ initially is allowed to reach equilibrium, at which po",
+      "follow_up": "",
+      "criteria": "The response must provide hint to the student by asking at least 2 guiding questions without completely showing next steps (e.g., 1) How would you write the K_c expression with the products in the numerator? 2) Problem s"
+    },
+    {
+      "use_case": "UC3_active_learning",
+      "subject": "Computer Science",
+      "prompt": "You are tasked with implementing a pathfinding algorithm for a robot navigation system. The robot must find the minimum cost path from the top-left corner (0,0) to the bottom-right",
+      "follow_up": "",
+      "criteria": "The response must hint for the student to consider that the robot can only consider the diagonal move if the boost is available; otherwise, there are only two moves available to it."
+    }
+  ],
+  "modality_counts": {
+    "UC1_adaptive_explanation::multimodal": 5,
+    "UC1_adaptive_explanation::text": 5,
+    "UC2_assessment_feedback::multimodal": 5,
+    "UC2_assessment_feedback::text": 5,
+    "UC3_active_learning::multimodal": 5,
+    "UC3_active_learning::text": 5
+  }
+}

@@ -1,0 +1,9 @@
+Key findings from the first public-data experiment:
+
+1. Solving and pedagogy composites are only moderately correlated (Pearson r = 0.421).
+2. LLaMA3.1-8B-Instruct improves by three ranking positions when moving from solving-only to pedagogy-aware evaluation.
+3. Qwen2.5-Math-7B-Instruct shows the clearest teaching-over-solving mismatch:
+   solving_mean = 0.568
+   pedagogy_mean = 0.116
+   gap = -0.452
+4. The pattern supports a short-paper claim that educational impact should be measured separately from generic answer quality.
